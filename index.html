@@ -5,49 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Thainá Zocolan · CV + Portfólio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* Paleta saturada (imagem 1) */
+    /* Paleta saturada */
     --lime: #bfff0a;
     --pink: #ff0082;
     --purple: #c853ff;
     --gray-dark: #4a4a4a;
 
-    /* Paleta pastel (imagem 2) */
+    /* Paleta pastel */
     --lime-pastel: #e5ff7d;
     --yellow: #faef36;
     --lilac: #f5c7ff;
     --salmon: #ffc2c2;
     --gray-light: #cecece;
 
-    /* Neutros */
-    --offwhite: #fbfdfe;
+    /* Neutros Premium */
+    --offwhite: #fcfdfe;
     --dark: #4a4a4a;
-    --black: #1a1a1a;
-    --border: rgba(74,74,74,0.13);
-    --border-mid: rgba(74,74,74,0.25);
+    --black: #111111;
+    --border: rgba(74,74,74,0.1);
+    --border-mid: rgba(74,74,74,0.2);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', sans-serif;
     background: var(--offwhite);
     color: var(--black);
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    line-height: 1.65; /* Aumentado ligeiramente para melhor respiro */
+    line-height: 1.7;
+    letter-spacing: -0.01em;
   }
 
   .pf {
-    max-width: 740px; /* Ajuste subtil na largura máxima */
+    max-width: 760px;
     margin: 0 auto;
-    padding: 4rem 2rem 5rem;
+    padding: 5rem 2rem 6rem;
   }
 
-  /* PRINT */
+  /* MEDIA QUERIES */
   @media print {
     body { background: white; }
     .pf { padding: 1.5rem 1rem 2rem; }
@@ -58,56 +60,58 @@
   }
 
   @media (max-width: 600px) {
-    .pf { padding: 2.5rem 1.25rem 3rem; }
-    .pf-name { font-size: 34px !important; letter-spacing: -0.02em !important; }
-    .xp-item { grid-template-columns: 1fr !important; gap: 0.25rem !important; }
+    .pf { padding: 3rem 1.5rem; }
+    .pf-name { font-size: 38px !important; }
+    .xp-item { grid-template-columns: 1fr !important; gap: 0.5rem !important; }
     .d-grid { grid-template-columns: 1fr !important; }
     .skills-grid { grid-template-columns: 1fr 1fr !important; }
   }
 
-  /* ── HEADER ── */
+  /* ── HEADER (ESTILO EDITORIAL) ── */
   .pf-header {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
+    margin-bottom: 3.5rem;
+    padding-bottom: 2.5rem;
     border-bottom: 1px solid var(--border);
   }
 
   .pf-eyebrow {
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 11px;
     font-weight: 600;
-    letter-spacing: 0.15em;
+    letter-spacing: 0.2em; /* Espaçamento chique estilo editorial */
     text-transform: uppercase;
     color: var(--dark);
-    margin-bottom: 1rem;
+    margin-bottom: 1.2rem;
   }
 
   .pf-name {
-    font-family: 'Syne', sans-serif;
-    font-size: 48px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 54px;
     font-weight: 800;
     line-height: 1.1;
-    letter-spacing: -0.03em; /* Remove o achatamento visual da fonte Syne */
-    margin-bottom: 0.5rem;
+    letter-spacing: -0.03em;
+    color: var(--black);
+    margin-bottom: 0.6rem;
   }
 
   .pf-role {
-    font-family: 'Syne', sans-serif;
-    font-size: 21px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
     font-weight: 500;
-    line-height: 1.3;
+    line-height: 1.4;
     letter-spacing: -0.01em;
     color: var(--pink);
-    margin-bottom: 1.2rem;
+    margin-bottom: 1.5rem;
   }
 
   .pf-contact-line {
     font-size: 13px;
     font-weight: 400;
     color: var(--dark);
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
     display: flex;
     flex-wrap: wrap;
-    gap: 6px 16px;
+    gap: 6px 18px;
     align-items: center;
   }
 
@@ -115,18 +119,18 @@
     color: var(--dark);
     text-decoration: none;
     border-bottom: 1px solid var(--border-mid);
-    transition: color 0.15s;
+    transition: color 0.15s, border-color 0.15s;
   }
 
   .pf-contact-line a:hover { color: var(--pink); border-color: var(--pink); }
 
   .pf-tagline {
-    font-size: 14.5px;
+    font-size: 15px;
     font-weight: 400;
     color: var(--dark);
-    line-height: 1.75;
-    max-width: 620px;
-    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    max-width: 660px;
+    margin-bottom: 1.8rem;
   }
 
   .pf-tags {
@@ -138,27 +142,28 @@
   .pf-tag {
     font-size: 11px;
     font-weight: 500;
-    padding: 5px 12px;
+    padding: 6px 14px;
     border-radius: 100px;
     border: 1px solid var(--border-mid);
     color: var(--dark);
     background: white;
+    letter-spacing: 0.01em;
   }
 
   /* ── SECTIONS ── */
-  .pf-section { margin-bottom: 3.25rem; }
+  .pf-section { margin-bottom: 4rem; }
 
   .pf-label {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.15em;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
     color: var(--dark);
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 12px;
   }
 
   .pf-label::after {
@@ -168,31 +173,31 @@
     background: var(--border);
   }
 
-  /* ── ABOUT ── */
+  /* ── SOBRE ── */
   .pf-about {
-    font-size: 14.5px;
+    font-size: 15px;
     font-weight: 400;
-    line-height: 1.85;
+    line-height: 1.9;
     color: var(--dark);
-    max-width: 680px;
+    max-width: 700px;
   }
 
   .pf-about strong { font-weight: 600; color: var(--black); }
 
   /* ── CASES ── */
-  .pf-cases { display: flex; flex-direction: column; gap: 16px; }
+  .pf-cases { display: flex; flex-direction: column; gap: 20px; }
 
   .pf-case {
     background: white;
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.6rem;
-    transition: border-color 0.15s, box-shadow 0.15s;
+    border-radius: 16px;
+    padding: 2rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
   }
 
   .pf-case:hover { 
-    border-color: var(--border-mid);
-    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    border-color: rgba(74,74,74,0.18);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.015);
   }
 
   .case-head {
@@ -200,25 +205,28 @@
     align-items: flex-start;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.8rem;
   }
 
   .case-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 17px;
     font-weight: 700;
     line-height: 1.4;
     letter-spacing: -0.01em;
+    color: var(--black);
   }
 
   .badge {
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 10px;
     font-weight: 600;
-    padding: 4px 10px;
+    padding: 5px 12px;
     border-radius: 100px;
     white-space: nowrap;
     flex-shrink: 0;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
   }
 
   .b-brand   { background: var(--lilac); color: #5a1080; border: 1px solid var(--purple); }
@@ -227,25 +235,25 @@
   .b-plan    { background: var(--salmon); color: #7a0030; border: 1px solid var(--pink); }
 
   .case-desc {
-    font-size: 13.5px;
+    font-size: 14px;
     font-weight: 400;
     color: var(--dark);
-    line-height: 1.7;
-    margin-bottom: 1rem;
+    line-height: 1.75;
+    margin-bottom: 1.2rem;
   }
 
   .tags-row {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-bottom: 1rem;
+    margin-bottom: 1.2rem;
   }
 
   .dtag {
     font-size: 11px;
     font-weight: 400;
-    padding: 4px 10px;
-    border-radius: 6px;
+    padding: 5px 11px;
+    border-radius: 8px;
     background: var(--offwhite);
     color: var(--dark);
     border: 1px solid var(--border);
@@ -278,9 +286,9 @@
 
   /* ── TOGGLE ── */
   .toggle-btn {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
     color: var(--dark);
     cursor: pointer;
     display: inline-flex;
@@ -290,8 +298,8 @@
     border: none;
     background: none;
     padding: 4px 0;
-    opacity: 0.6;
-    transition: opacity 0.1s;
+    opacity: 0.7;
+    transition: opacity 0.15s, color 0.15s;
   }
 
   .toggle-btn:hover { opacity: 1; color: var(--pink); }
@@ -299,32 +307,32 @@
 
   .detail-panel {
     display: none;
-    margin-top: 1.25rem;
-    padding-top: 1.25rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
     border-top: 1px solid var(--border);
   }
 
   .detail-panel.open { display: block; }
 
   /* ── DETAIL INNER ── */
-  .d-block { margin-bottom: 1.25rem; }
+  .d-block { margin-bottom: 1.5rem; }
   .d-block:last-child { margin-bottom: 0; }
 
   .d-heading {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--pink);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.6rem;
   }
 
   .d-text {
-    font-size: 13px;
+    font-size: 13.5px;
     font-weight: 400;
     color: var(--dark);
-    line-height: 1.75;
+    line-height: 1.8;
   }
 
   .d-text strong { font-weight: 600; color: var(--black); }
@@ -332,30 +340,30 @@
   .d-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin-top: 0.65rem;
+    gap: 12px;
+    margin-top: 0.8rem;
   }
 
   .d-card {
     background: var(--offwhite);
     border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.85rem;
+    border-radius: 10px;
+    padding: 1rem;
   }
 
   .d-card-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
     font-weight: 700;
     color: var(--black);
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.4rem;
   }
 
   .d-card-text {
-    font-size: 12px;
+    font-size: 12.5px;
     font-weight: 400;
     color: var(--dark);
-    line-height: 1.65;
+    line-height: 1.7;
   }
 
   .d-flow {
@@ -372,7 +380,7 @@
     background: white;
     border: 1px solid var(--border);
     border-radius: 4px;
-    padding: 3px 8px;
+    padding: 4px 10px;
     color: var(--dark);
   }
 
@@ -382,7 +390,7 @@
     display: inline-block;
     font-size: 11px;
     font-weight: 500;
-    padding: 3px 8px;
+    padding: 4px 10px;
     border-radius: 100px;
     margin: 2px;
   }
@@ -395,133 +403,134 @@
   /* ── SKILLS ── */
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
-    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
   }
 
   .skill-card {
     border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 1.2rem;
+    border-radius: 12px;
+    padding: 1.5rem;
     background: white;
   }
 
   .skill-lbl {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--pink);
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.8rem;
   }
 
   .skill-items {
-    font-size: 12.5px;
-    font-weight: 400;
-    color: var(--dark);
-    line-height: 1.7;
-  }
-
-  /* ── XP / FORMAÇÃO ── */
-  .xp-list { display: flex; flex-direction: column; gap: 1.75rem; }
-
-  .xp-item {
-    display: grid;
-    grid-template-columns: 110px 1fr;
-    gap: 1rem;
-  }
-
-  .xp-year {
-    font-family: 'Syne', sans-serif;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: var(--dark);
-    opacity: 0.6;
-    padding-top: 2px;
-    line-height: 1.5;
-  }
-
-  .xp-role {
-    font-family: 'Syne', sans-serif;
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1.4;
-    letter-spacing: -0.01em;
-    margin-bottom: 3px;
-  }
-
-  .xp-co {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--dark);
-    margin-bottom: 6px;
-  }
-
-  .xp-note {
-    font-size: 13px;
-    font-weight: 400;
-    color: var(--dark);
-    line-height: 1.7;
-    opacity: 0.85;
-  }
-
-  .xp-bullets {
     font-size: 13px;
     font-weight: 400;
     color: var(--dark);
     line-height: 1.75;
-    padding-left: 1.1rem;
-    margin-top: 6px;
   }
 
-  .xp-bullets li { margin-bottom: 4px; }
+  /* ── XP / FORMAÇÃO ── */
+  .xp-list { display: flex; flex-direction: column; gap: 2.2rem; }
+
+  .xp-item {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 1rem;
+  }
+
+  .xp-year {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark);
+    opacity: 0.6;
+    line-height: 1.6;
+  }
+
+  .xp-role {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    color: var(--black);
+    margin-bottom: 4px;
+  }
+
+  .xp-co {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 8px;
+  }
+
+  .xp-note {
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.75;
+    opacity: 0.85;
+  }
+
+  .xp-bullets {
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.8;
+    padding-left: 1.2rem;
+    margin-top: 8px;
+  }
+
+  .xp-bullets li { margin-bottom: 6px; }
 
   /* ── QUOTES ── */
   .quote {
     border-left: 3px solid var(--lime);
-    padding-left: 1.2rem;
-    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
   }
 
   .quote-text {
-    font-size: 13.5px;
+    font-size: 14px;
     font-style: italic;
     font-weight: 400;
     color: var(--dark);
-    line-height: 1.7;
-    margin-bottom: 5px;
+    line-height: 1.8;
+    margin-bottom: 6px;
   }
 
   .quote-author {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 11px;
     font-weight: 700;
+    letter-spacing: 0.02em;
     color: var(--dark);
-    opacity: 0.65;
+    opacity: 0.7;
   }
 
   /* ── CONTACT ── */
   .contact-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
   }
 
   .btn {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 500;
-    padding: 11px 20px;
-    border-radius: 8px;
+    padding: 12px 24px;
+    border-radius: 100px; /* Botões arredondados premium */
     border: 1px solid var(--border-mid);
     background: white;
     color: var(--black);
     display: inline-flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     text-decoration: none;
-    transition: background 0.15s, border-color 0.15s;
+    transition: background 0.15s, border-color 0.15s, transform 0.1s;
   }
 
   .btn:hover { background: var(--offwhite); border-color: var(--dark); }
@@ -532,10 +541,10 @@
   .lang-row { display: flex; gap: 10px; flex-wrap: wrap; }
 
   .lang-badge {
-    font-size: 12.5px;
+    font-size: 13px;
     font-weight: 400;
-    padding: 6px 14px;
-    border-radius: 8px;
+    padding: 8px 16px;
+    border-radius: 100px;
     border: 1px solid var(--border);
     background: white;
     color: var(--dark);
@@ -544,7 +553,7 @@
   .lang-badge span {
     font-weight: 700;
     color: var(--black);
-    font-family: 'Syne', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
   }
 </style>
 </head>
@@ -633,7 +642,7 @@
           <ul class="xp-bullets">
             <li>Primeira estratégia de conteúdo da instituição</li>
             <li>Crescimento orgânico de 100 a 10 mil seguidores no Instagram</li>
-            <li>Gestão de redes sociais e produção de conteúdo institucional</li>
+            <li>Gestão de redes sociais e produção de conteúdo institutional</li>
             <li>Relatórios de sustentabilidade (GRI) e podcast institucional</li>
           </ul>
         </div>
@@ -821,7 +830,7 @@
           </div>
           <div class="d-block">
             <p class="d-heading">Como foi estruturado</p>
-            <p class="d-text">O mês foi organizado em torno do momento do público na jornada, com públicos em estágios distintos de maturidade. Cada canal recebeu um calendário com lógica própria (not apenas replicação de conteúdo), e os briefings de blog e newsletter foram desenvolvidos a partir dos mesmos pilares editoriais do mês.</p>
+            <p class="d-text">O mês foi organizado em torno do momento do público na jornada, com públicos em estágios distintos de maturidade. Cada canal recebeu um calendário com lógica própria (não apenas replicação de conteúdo), e os briefings de blog e newsletter foram desenvolvidos a partir dos mesmos pilares editoriais do mês.</p>
           </div>
           <div class="d-block">
             <p class="d-heading">GPT de produção editorial</p>
