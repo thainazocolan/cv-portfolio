@@ -27,7 +27,7 @@
     --offwhite: #fbfdfe;
     --dark: #4a4a4a;
     --black: #1a1a1a;
-    --border: rgba(7a, 7a, 7a, 0.08);
+    --border: rgba(74, 74, 74, 0.08);
     --border-hover: rgba(255, 0, 130, 0.15);
     --shadow-sm: 0 2px 8px rgba(74, 74, 74, 0.03);
     --shadow-md: 0 10px 30px rgba(74, 74, 74, 0.06);
@@ -48,19 +48,19 @@
   .pf {
     max-width: 760px;
     margin: 0 auto;
-    padding: 5rem 2rem 6rem;
+    padding: 6rem 2rem 7rem;
   }
 
   @media (max-width: 600px) {
-    .pf { padding: 3rem 1.25rem 4rem; }
-    .pf-name { font-size: 36px !important; }
+    .pf { padding: 3.5rem 1.25rem 4.5rem; }
+    .pf-name { font-size: 38px !important; }
     .xp-item { grid-template-columns: 1fr !important; gap: 0.5rem !important; }
     .skills-grid { grid-template-columns: 1fr !important; }
   }
 
   /* ── HEADER ── */
   .pf-header {
-    margin-bottom: 3.5rem;
+    margin-bottom: 4rem;
     padding-bottom: 2.5rem;
     border-bottom: 1px solid var(--border);
   }
@@ -77,7 +77,7 @@
 
   .pf-name {
     font-family: 'Syne', sans-serif;
-    font-size: 52px;
+    font-size: 54px;
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -0.02em;
@@ -97,7 +97,7 @@
     font-size: 12.5px;
     font-weight: 400;
     color: var(--dark);
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.8rem;
     display: flex;
     flex-wrap: wrap;
     gap: 8px 16px;
@@ -119,8 +119,8 @@
     font-weight: 400;
     color: var(--dark);
     line-height: 1.8;
-    max-width: 620px;
-    margin-bottom: 1.5rem;
+    max-width: 640px;
+    margin-bottom: 1.8rem;
   }
 
   .pf-tags {
@@ -141,7 +141,7 @@
   }
 
   /* ── SECTIONS ── */
-  .pf-section { margin-bottom: 3.5rem; }
+  .pf-section { margin-bottom: 4rem; }
 
   .pf-label {
     font-family: 'Syne', sans-serif;
@@ -150,7 +150,7 @@
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--black);
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.8rem;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -175,13 +175,13 @@
   .pf-about strong { font-weight: 600; color: var(--black); }
 
   /* ── CASES ── */
-  .pf-cases { display: flex; flex-direction: column; gap: 16px; }
+  .pf-cases { display: flex; flex-direction: column; gap: 18px; }
 
   .pf-case {
     background: white;
     border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 1.75rem;
+    padding: 1.85rem;
     box-shadow: var(--shadow-sm);
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -197,7 +197,7 @@
     align-items: flex-start;
     justify-content: space-between;
     gap: 1.5rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.85rem;
   }
 
   .case-title {
@@ -220,7 +220,7 @@
     flex-shrink: 0;
   }
 
-  /* Aplicação da Lógica de Cores Corporativas nos Badges */
+  /* Lógica Visual Corporativa nos Badges */
   .b-brand   { background: var(--bg-branding); color: var(--txt-branding); }
   .b-strategy{ background: var(--bg-strategy); color: var(--txt-strategy); }
   .b-ops     { background: var(--bg-ops); color: var(--txt-ops); }
@@ -231,14 +231,14 @@
     font-weight: 400;
     color: var(--dark);
     line-height: 1.7;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.2rem;
   }
 
   .tags-row {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.2rem;
   }
 
   .dtag {
@@ -319,7 +319,7 @@
 
   .d-text strong { font-weight: 600; color: var(--black); }
 
-  /* Aplicação da Lógica de Cores nos Pills Internos */
+  /* Lógica de Cores nos Pills Internos */
   .d-pill {
     display: inline-block;
     font-size: 11px;
@@ -337,13 +337,13 @@
   .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 12px;
+    gap: 14px;
   }
 
   .skill-card {
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 1.25rem;
+    padding: 1.35rem;
     background: white;
     box-shadow: var(--shadow-sm);
   }
@@ -366,7 +366,7 @@
   }
 
   /* ── XP / TRAJETÓRIA ── */
-  .xp-list { display: flex; flex-direction: column; gap: 2rem; }
+  .xp-list { display: flex; flex-direction: column; gap: 2.2rem; }
 
   .xp-item {
     display: grid;
@@ -413,7 +413,7 @@
   .quote {
     border-left: 3px solid var(--pink);
     padding-left: 1.25rem;
-    margin-bottom: 1.75rem;
+    margin-bottom: 1.85rem;
   }
 
   .quote-text {
@@ -442,7 +442,7 @@
     font-family: 'Montserrat', sans-serif;
     font-size: 13px;
     font-weight: 600;
-    padding: 12px 22px;
+    padding: 12px 24px;
     border-radius: 10px;
     border: 1px solid rgba(74,74,74,0.15);
     background: white;
@@ -500,8 +500,6 @@
 
     <div class="pf-contact-line">
       <span>Poços de Caldas, MG</span>
-      <span>·</span>
-      <a href="tel:+5511983481654">+55 (11) 98348-1654</a>
       <span>·</span>
       <a href="mailto:thainazocolan@hotmail.com">thainazocolan@hotmail.com</a>
       <span>·</span>
@@ -593,7 +591,7 @@
       </div>
       <div class="skill-card">
         <p class="skill-lbl">Produção</p>
-        <p class="skill-items">Briefing editorial · Roteirização · Curadoria estética · Calendários multicanal · E-mail marketing · Comunicação interna</p>
+        <p class="skill-items">Briefing editorial · Roteirização · Curadoria estética · Calendários multicanal · E-mail marketing · Communication interna</p>
       </div>
       <div class="skill-card">
         <p class="skill-lbl">Gestão & dados</p>
@@ -683,7 +681,7 @@
 
       <div class="pf-case">
         <div class="case-head">
-          <span class="case-title">Gestão de Produção de Conteúdo no Asana</span>
+          <span class="case-title">Gestão de Production de Conteúdo no Asana</span>
           <span class="badge b-ops">Operações</span>
         </div>
         <p class="case-desc">Estruturação e acompanhamento de sprints de conteúdo para múltiplas campanhas simultâneas em três idiomas, com fluxo de subtarefas por formato, aprovação e programação, integrando equipes internas e fornecedores externos.</p>
@@ -759,6 +757,7 @@
     <div class="contact-row">
       <a class="btn primary" href="mailto:thainazocolan@hotmail.com">✉ thainazocolan@hotmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/thainazocolan" target="_blank">in LinkedIn</a>
+      <a class="btn" href="https://wa.me/5511983481654?text=Ol%C3%A1%2C%20Thain%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank">💬 WhatsApp</a>
     </div>
   </div>
 
