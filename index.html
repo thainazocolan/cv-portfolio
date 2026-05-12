@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thainá Zocolan · CV + Portfólio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Cores de Destaque */
+    --pink: #ff0082;
+    --purple: #c853ff;
+
+    /* Cores de Categoria (Modo Claro - Pastel) */
+    --bg-branding: #f5c7ff;
+    --txt-branding: #5a1080;
+    --bg-strategy: #faef36;
+    --txt-strategy: #5a4400;
+    --bg-ops: #e5ff7d;
+    --txt-ops: #2c4400;
+    --bg-plan: #ffc2c2;
+    --txt-plan: #7a0030;
+
+    /* Neutros (Modo Claro) */
+    --offwhite: #fbfdfe;
+    --dark: #4a4a4a;
+    --black: #1a1a1a;
+    --border: rgba(74, 74, 74, 0.08);
+    --border-hover: rgba(255, 0, 130, 0.15);
+    --card-bg: #ffffff;
+    --shadow-sm: 0 2px 8px rgba(74, 74, 74, 0.03);
+    --shadow-md: 0 10px 30px rgba(74, 74, 74, 0.06);
+  }
+
+  /* Preferência de Modo Escuro Automático */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --offwhite: #121212;
+      --dark: #a0a0a0;
+      --black: #f5f5f5;
+      --border: rgba(255, 255, 255, 0.1);
+      --border-hover: rgba(255, 0, 130, 0.4);
+      --card-bg: #1a1a1a;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+      --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+      /* Ajuste sutil dos tons pastel no modo escuro para melhor contraste */
+      --bg-branding: #4a1d5a;
+      --txt-branding: #f5c7ff;
+      --bg-strategy: #5a4400;
+      --txt-strategy: #faef36;
+      --bg-ops: #2c4400;
+      --txt-ops: #e5ff7d;
+      --bg-plan: #5a0022;
+      --txt-plan: #ffc2c2;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--offwhite);
+    color: var(--black);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    line-height: 1.65;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  .pf {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 6rem 2rem 7rem;
+  }
+
+  @media (max-width: 600px) {
+    .pf { padding: 3.5rem 1.25rem 4.5rem; }
+    .pf-name { font-size: 38px !important; }
+    .xp-item { grid-template-columns: 1fr !important; gap: 0.5rem !important; }
+    .skills-grid { grid-template-columns: 1fr !important; }
+  }
+
+  /* ── HEADER ── */
+  .pf-header {
+    margin-bottom: 4rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .pf-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--dark);
+    margin-bottom: 1.2rem;
+    opacity: 0.8;
+  }
+
+  .pf-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 54px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .pf-role {
+    font-family: 'Syne', sans-serif;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--pink);
+    margin-bottom: 1.2rem;
+  }
+
+  .pf-contact-line {
+    font-size: 12.5px;
+    font-weight: 400;
+    color: var(--dark);
+    margin-bottom: 1.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    align-items: center;
+  }
+
+  .pf-contact-line a {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(128,128,128,0.4);
+    transition: all 0.2s ease;
+  }
+
+  .pf-contact-line a:hover { color: var(--pink); border-color: var(--pink); }
+
+  .pf-tagline {
+    font-size: 14.5px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.8;
+    max-width: 640px;
+    margin-bottom: 1.8rem;
+  }
+
+  .pf-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .pf-tag {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 100px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    color: var(--dark);
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* ── SECTIONS ── */
+  .pf-section { margin-bottom: 4rem; }
+
+  .pf-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--black);
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .pf-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* ── SOBRE ── */
+  .pf-about {
+    font-size: 14.5px;
+    font-weight: 400;
+    line-height: 1.9;
+    color: var(--dark);
+    max-width: 660px;
+  }
+
+  .pf-about strong { font-weight: 600; color: var(--black); }
+
+  /* ── CASES ── */
+  .pf-cases { display: flex; flex-direction: column; gap: 18px; }
+
+  .pf-case {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.85rem;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .pf-case:hover { 
+    border-color: var(--border-hover); 
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+
+  .case-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .case-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--black);
+  }
+
+  .badge {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .b-brand   { background: var(--bg-branding); color: var(--txt-branding); }
+  .b-strategy{ background: var(--bg-strategy); color: var(--txt-strategy); }
+  .b-ops     { background: var(--bg-ops); color: var(--txt-ops); }
+  .b-plan    { background: var(--bg-plan); color: var(--txt-plan); }
+
+  .case-desc {
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+  }
+
+  .tags-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 1.2rem;
+  }
+
+  .dtag {
+    font-size: 11.5px;
+    font-weight: 400;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--offwhite);
+    color: var(--dark);
+    border: 1px solid var(--border);
+  }
+
+  .dtag.ai { 
+    background: rgba(200, 83, 255, 0.1); 
+    color: var(--purple); 
+    border-color: rgba(200, 83, 255, 0.2);
+    font-weight: 500;
+  }
+
+  /* ── ACORDION ── */
+  .toggle-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dark);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 0.5rem;
+    border: none;
+    background: none;
+    padding: 0;
+    transition: color 0.2s ease;
+  }
+
+  .toggle-btn:hover { color: var(--pink); }
+  
+  .toggle-arrow { 
+    display: inline-block; 
+    font-size: 14px;
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1); 
+  }
+
+  .detail-panel {
+    display: none;
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .detail-panel.open { display: block; animation: fadeIn 0.3s ease; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .d-block { margin-bottom: 1.25rem; }
+  .d-block:last-child { margin-bottom: 0; }
+
+  .d-heading {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--pink);
+    margin-bottom: 0.5rem;
+  }
+
+  .d-text {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.75;
+  }
+
+  .d-text strong { font-weight: 600; color: var(--black); }
+
+  .d-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin: 2px;
+  }
+  .d-pill.branding { background: var(--bg-branding); color: var(--txt-branding); }
+  .d-pill.strategy { background: var(--bg-strategy); color: var(--txt-strategy); }
+  .d-pill.ops      { background: var(--bg-ops); color: var(--txt-ops); }
+  .d-pill.plan     { background: var(--bg-plan); color: var(--txt-plan); }
+
+  /* ── SKILLS ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+  }
+
+  .skill-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.35rem;
+    background: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .skill-lbl {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--pink);
+    margin-bottom: 0.6rem;
+  }
+
+  .skill-items {
+    font-size: 12.5px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* ── TRAJETÓRIA ── */
+  .xp-list { display: flex; flex-direction: column; gap: 2.2rem; }
+
+  .xp-item {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 1.5rem;
+  }
+
+  .xp-year {
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--dark);
+    opacity: 0.7;
+    line-height: 1.5;
+  }
+
+  .xp-role {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 4px;
+    color: var(--black);
+  }
+
+  .xp-co {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--pink);
+    margin-bottom: 8px;
+  }
+
+  .xp-bullets {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.75;
+    padding-left: 1.1rem;
+  }
+
+  .xp-bullets li { margin-bottom: 4px; }
+
+  /* ── DEPOIMENTOS ── */
+  .quote {
+    border-left: 3px solid var(--pink);
+    padding-left: 1.25rem;
+    margin-bottom: 1.85rem;
+  }
+
+  .quote-text {
+    font-size: 13.5px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.7;
+    margin-bottom: 6px;
+  }
+
+  .quote-author {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--black);
+    opacity: 0.8;
+  }
+
+  /* ── CONTATO ── */
+  .contact-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .btn {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--black);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+  }
+
+  .btn:hover { background: var(--offwhite); border-color: var(--black); transform: translateY(-1px); }
+  
+  .btn.primary { 
+    background: var(--pink); 
+    color: white; 
+    border-color: var(--pink); 
+  }
+  
+  .btn.primary:hover { 
+    background: #e0006e; 
+    border-color: #e0006e; 
+    box-shadow: 0 4px 12px rgba(255, 0, 130, 0.2); 
+  }
+
+  /* ── IDIOMAS ── */
+  .lang-row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+  .lang-badge {
+    font-size: 13px;
+    font-weight: 400;
+    padding: 8px 16px;
+    border-radius: 100px;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--dark);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .lang-badge span {
+    font-weight: 600;
+    color: var(--black);
+    font-family: 'Syne', sans-serif;
+  }
+</style>
+</head>
+<body>
+<div class="pf">
+
+  <div class="pf-header">
+    <p class="pf-eyebrow">CV + Portfólio · Estratégia de Conteúdo</p>
+    <h1 class="pf-name">Thainá Zocolan</h1>
+    <p class="pf-role">Content Strategist · Redatora Publicitária Sênior</p>
+
+    <div class="pf-contact-line">
+      <span>Poços de Caldas, MG</span>
+      <span>·</span>
+      <a href="mailto:thainazocolan@hotmail.com">thainazocolan@hotmail.com</a>
+      <span>·</span>
+      <a href="https://www.linkedin.com/in/thainazocolan" target="_blank">LinkedIn</a>
+    </div>
+
+    <p class="pf-tagline">7+ anos estruturando estratégias de conteúdo para marcas: do diagnóstico ao sistema editorial completo, com gestão de produção, governança de voz e uso de IA para escalar com consistência.</p>
+
+    <div class="pf-tags">
+      <span class="pf-tag">Estratégia de conteúdo</span>
+      <span class="pf-tag">Identidade verbal</span>
+      <span class="pf-tag">Sistema editorial</span>
+      <span class="pf-tag">Planejamento editorial</span>
+      <span class="pf-tag">Inbound marketing</span>
+      <span class="pf-tag">Tom de voz</span>
+      <span class="pf-tag">Social media orgânico</span>
+      <span class="pf-tag">Copywriting</span>
+      <span class="pf-tag">IA generativa</span>
+      <span class="pf-tag">Pós em Fashion Business</span>
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Sobre</p>
+    <p class="pf-about">
+      Sou profissional de comunicação e conteúdo com foco em <strong>estratégia, planejamento e branding editorial</strong>. Ao longo de 7 anos, construí narrativas de marca, defini tom de voz, estruturei sistemas editoriais integrados e gerenciei a produção de conteúdo com agências, redatores e equipes multidisciplinares.<br><br>
+      Meu trabalho não para no calendário: começa no diagnóstico, passa pela arquitetura de canais, pelos clusters de conteúdo, pela governança editorial e chega até os GPTs que desenvolvo para garantir que qualquer pessoa produza dentro da estratégia, sem perder a voz da marca.<br><br>
+      Tenho <strong>pós-graduação em Fashion Business pela FAAP</strong> e experiência em campanhas de performance, e-mail marketing e projetos de inovação em comunicação, incluindo desenvolvimento de agentes de IA para otimização e padronização de conteúdo.
+    </p>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Trajetória Profissional</p>
+    <div class="xp-list">
+
+      <div class="xp-item">
+        <span class="xp-year">2021 – hoje</span>
+        <div>
+          <p class="xp-role">Redatora Publicitária Sênior · Estratégia de Conteúdo e Social Media</p>
+          <p class="xp-co">IBS Americas</p>
+          <ul class="xp-bullets">
+            <li>Estratégia, planejamento e execução de conteúdo em canais digitais</li>
+            <li>Planejamento editorial e definição de pautas para redes sociais, blog e campanhas</li>
+            <li>Copywriting para campanhas de performance e aquisição</li>
+            <li>Gestão de e-mail marketing e nutrição de leads</li>
+            <li>Criação do manual de voz e identidade verbal da marca</li>
+            <li>Gestão de comunicação interna e intranet</li>
+            <li>Desenvolvimento de agentes de IA para conteúdo e padronização de linguagem</li>
+            <li>Briefings para agência e gestão de fornecedores externos</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-year">2025</span>
+        <div>
+          <p class="xp-role">Conteudista Freelancer</p>
+          <p class="xp-co">SEBRAE</p>
+          <ul class="xp-bullets">
+            <li>E-book "Networking – Maximizando resultados pós-feira"</li>
+            <li>Conteúdo educativo para eventos empresariais</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-year">2019 – 2021</span>
+        <div>
+          <p class="xp-role">Assistente de Comunicação e Marketing</p>
+          <p class="xp-co">Instituto da Oportunidade Social (IOS)</p>
+          <ul class="xp-bullets">
+            <li>Primeira estratégia de conteúdo da instituição</li>
+            <li>Crescimento orgânico de 100 a 10 mil seguidores no Instagram</li>
+            <li>Gestão de redes sociais e produção de conteúdo institucional</li>
+            <li>Relatórios de sustentabilidade (GRI) e podcast institucional</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Competências</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <p class="skill-lbl">Estratégia</p>
+        <p class="skill-items">Sistema editorial · Planejamento por funil · Tom de voz · Identidade verbal · Clusters de conteúdo · Inbound · SEO · Copywriting</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-lbl">Produção</p>
+        <p class="skill-items">Briefing editorial · Roteirização · Curadoria estética · Calendários multicanal · E-mail marketing · Comunicação interna</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-lbl">Gestão & dados</p>
+        <p class="skill-items">Asana · Trello · Google Analytics · Looker Studio · Semrush · RD Station · Salesforce · WordPress</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-lbl">IA & automação</p>
+        <p class="skill-items">ChatGPT · Claude · Gemini · ManyChat · GPTs personalizados · Agentes de IA · Otimização de fluxos</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Cases de Trabalho</p>
+    <div class="pf-cases">
+
+      <div class="pf-case">
+        <div class="case-head">
+          <span class="case-title">Manual de Identidade Verbal · Guia Corporativo</span>
+          <span class="badge b-brand">Branding Verbal</span>
+        </div>
+        <p class="case-desc">Criação do guia oficial de governança editorial de uma empresa de intercâmbio corporativo: documento que define arquétipo de marca, subarquétipos funcionais, faixas de modulação por canal e critérios de aprovação de conteúdo. Complementado por um GPT personalizado para escrita e revisão com consistência de voz.</p>
+        <div class="tags-row">
+          <span class="dtag">Arquétipo Mentor Global</span>
+          <span class="dtag">Subarquétipos funcionais</span>
+          <span class="dtag">Regras inegociáveis</span>
+          <span class="dtag ai">GPT de escrita e revisão</span>
+        </div>
+        <button class="toggle-btn" onclick="tog(this)"><span class="toggle-arrow">▾</span> ver detalhes do projeto</button>
+        <div class="detail-panel">
+          <div class="d-block">
+            <p class="d-heading">Contexto</p>
+            <p class="d-text">A empresa não tinha um documento formal de governança verbal. A comunicação era produzida por múltiplos fornecedores (agência, redatores freelancers, equipe interna) sem critérios unificados de tom, postura ou modulação por canal.</p>
+          </div>
+          <div class="d-block">
+            <p class="d-heading">Abordagem</p>
+            <p class="d-text">Desenvolvi um manual de governança editorial sólido. O documento define a voz institucional como única e estável, e prevê modulações por situação comunicacional. A estrutura inclui arquétipo de marca, subarquétipos funcionais, faixas de intensidade de voz por canal, critérios de aprovação e um teste de coerência para qualquer peça antes de ir ao ar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pf-case">
+        <div class="case-head">
+          <span class="case-title">Estratégia de Conteúdo · Sistema Editorial Completo</span>
+          <span class="badge b-strategy">Estratégia</span>
+        </div>
+        <p class="case-desc">Estratégia de conteúdo completa para uma empresa de intercâmbio corporativo: diagnóstico editorial, arquitetura de canais, clusters temáticos, estratégia trimestral com missão editorial por período, estratégia da newsletter como produto de marketing e GPT de conteúdo para escalar a produção com consistência.</p>
+        <div class="tags-row">
+          <span class="dtag">Diagnóstico</span>
+          <span class="dtag">Clusters de conteúdo</span>
+          <span class="dtag">Estratégia de newsletter</span>
+          <span class="dtag ai">GPT de conteúdo</span>
+        </div>
+        <button class="toggle-btn" onclick="tog(this)"><span class="toggle-arrow">▾</span> ver detalhes do projeto</button>
+        <div class="detail-panel">
+          <div class="d-block">
+            <p class="d-heading">Diagnóstico</p>
+            <p class="d-text">O diagnóstico revelou uma lacuna central: alto alcance não gerava leads proporcionais. Com ciclo de decisão longo, o conteúdo precisava gerar maturidade. A missão tornou-se: transformar atenção em avanço no funil através de clusters temáticos bem definidos.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pf-case">
+        <div class="case-head">
+          <span class="case-title">Sistema Editorial Mensal · Implementação Operacional</span>
+          <span class="badge b-strategy">Estratégia</span>
+        </div>
+        <p class="case-desc">Primeiro ciclo de implementação da estratégia de conteúdo: operacionalização completa de um mês editorial a partir da estratégia anual, com calendários diferenciados por plataforma, briefings para agência e execução dos três pilares (blog, newsletter e social media) em integração.</p>
+        <div class="tags-row">
+          <span class="dtag">Estratégia mensal</span>
+          <span class="dtag">Instagram & LinkedIn</span>
+          <span class="dtag">Briefings de Blog</span>
+          <span class="dtag ai">GPT de produção</span>
+        </div>
+        <button class="toggle-btn" onclick="tog(this)"><span class="toggle-arrow">▾</span> ver detalhes do projeto</button>
+        <div class="detail-panel">
+          <div class="d-block">
+            <p class="d-heading">Volume de entregas orquestrado</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:0.4rem">
+              <span class="d-pill strategy">Instagram: 13 posts + Stories</span>
+              <span class="d-pill strategy">LinkedIn: 10 posts estruturados</span>
+              <span class="d-pill branding">2 briefings de blog completos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pf-case">
+        <div class="case-head">
+          <span class="case-title">Gestão de Produção de Conteúdo no Asana</span>
+          <span class="badge b-ops">Operações</span>
+        </div>
+        <p class="case-desc">Estruturação e acompanhamento de sprints de conteúdo para múltiplas campanhas simultâneas em três idiomas, com fluxo de subtarefas por formato, aprovação e programação, integrando equipes internas e fornecedores externos.</p>
+        <div class="tags-row">
+          <span class="dtag">Sprints semanais</span>
+          <span class="dtag">Fluxo Trilingue (PT/EN/ES)</span>
+          <span class="dtag">Campos personalizados</span>
+        </div>
+        <button class="toggle-btn" onclick="tog(this)"><span class="toggle-arrow">▾</span> ver detalhes do projeto</button>
+        <div class="detail-panel">
+          <div class="d-block">
+            <p class="d-heading">Abordagem de Governança</p>
+            <p class="d-text">Organizei o fluxo de produção em sprints com tarefas padronizadas por idioma. O pipeline segue uma esteira lógica rígida de tradução, design e aprovação final, eliminando ruídos e atrasos de entrega com agências externas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pf-case">
+        <div class="case-head">
+          <span class="case-title">Crescimento Orgânico do Zero · Posicionamento de Marca</span>
+          <span class="badge b-plan">Planejamento</span>
+        </div>
+        <p class="case-desc">Criação da primeira estratégia de conteúdo para redes sociais de uma ONG de educação profissional, transformando canais estáticos em pontos de contato estratégicos e levando o Instagram de 100 para 10 mil seguidores com conteúdo 100% orgânico.</p>
+        <div class="tags-row">
+          <span class="dtag">Estratégia do zero</span>
+          <span class="dtag">Pilares editoriais</span>
+          <span class="dtag">Roteiros de vídeo</span>
+        </div>
+        <button class="toggle-btn" onclick="tog(this)"><span class="toggle-arrow">▾</span> ver detalhes do projeto</button>
+        <div class="detail-panel">
+          <div class="d-block">
+            <p class="d-heading">Resultado Estratégico</p>
+            <p class="d-text">Crescimento escalado através do mapeamento de personas e consistência de pautas. O canal tornou-se a principal ferramenta de atração orgânica institucional, gerando autoridade sem investimento em mídia paga.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Formação</p>
+    <div class="xp-list">
+      <div class="xp-item">
+        <span class="xp-year">FAAP</span>
+        <div><p class="xp-role">Pós-graduação em Fashion Business</p></div>
+      </div>
+      <div class="xp-item">
+        <span class="xp-year">Anhembi Morumbi</span>
+        <div><p class="xp-role">Graduação em Comunicação Social, Jornalismo</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">Idiomas</p>
+    <div class="lang-row">
+      <div class="lang-badge"><span>Português</span> · Nativo</div>
+      <div class="lang-badge"><span>Inglês</span> · B2</div>
+    </div>
+  </div>
+
+  <div class="pf-section">
+    <p class="pf-label">O que dizem</p>
+    <div class="quote">
+      <p class="quote-text">"Ela orquestra com muita fluidez o conteúdo de múltiplos canais e gerencia de forma exemplar o relacionamento com agências e equipes multidisciplinares."</p>
+      <p class="quote-author">Samanta Vaglieri, Coordenadora de Marketing Digital · IBS Americas</p>
+    </div>
+  </div>
+
+  <div class="pf-section" style="margin-bottom:0">
+    <p class="pf-label">Contato</p>
+    <div class="contact-row">
+      <a class="btn primary" href="mailto:thainazocolan@hotmail.com">✉ thainazocolan@hotmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/thainazocolan" target="_blank">in LinkedIn</a>
+      <a class="btn" href="https://wa.me/5511983481654?text=Ol%C3%A1%2C%20Thain%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank">💬 WhatsApp</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function tog(btn) {
+  const panel = btn.nextElementSibling;
+  const arrow = btn.querySelector('.toggle-arrow');
+  const isOpen = panel.classList.toggle('open');
+  arrow.style.transform = isOpen ? 'rotate(180deg)' : '';
+  const label = btn.childNodes[1];
+  label.textContent = isOpen ? ' fechar detalhes' : ' ver detalhes do projeto';
+}
+</script>
+</body>
+</html>
